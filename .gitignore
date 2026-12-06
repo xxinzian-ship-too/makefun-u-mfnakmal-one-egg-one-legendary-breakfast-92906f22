@@ -1,0 +1,5 @@
+# Build artefacts and local run output — never committed.
+__pycache__/
+*.py[cod]
+output/
+entry.png
